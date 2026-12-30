@@ -5,7 +5,7 @@ describe('Glia bootstrap', () => {
   it('exports application metadata', () => {
     expect(getAppInfo()).toEqual({
       name: 'Glia',
-      version: '0.4.0',
+      version: '0.5.0',
     });
   });
 });
