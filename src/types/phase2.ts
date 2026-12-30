@@ -170,6 +170,7 @@ export interface IncomingSelfbotMessageEvent {
 
 export interface SelfbotTransportClient {
   readonly userId: string | null;
+  getRawClient?(): unknown;
   login(token: string): Promise<void>;
   destroy(): Promise<void> | void;
   openDmChannel(userId: string): Promise<OwnerDmChannelHandle>;
