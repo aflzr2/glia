@@ -70,6 +70,9 @@ async function createDefaultSelfbotTransportClient(): Promise<SelfbotTransportCl
     get userId(): string | null {
       return typeof client.user?.id === 'string' ? client.user.id : null;
     },
+    getRawClient(): unknown {
+      return client;
+    },
     async login(token: string): Promise<void> {
       await client.login(token);
     },
@@ -235,6 +238,10 @@ export class SelfbotClient {
     if (this.state !== 'ready') {
       throw new UserAccountNotReadyError(this.state);
     }
+  }
+
+  getRawClient(): unknown {
+    return this.transportClient?.getRawClient?.() ?? null;
   }
 
   async start(): Promise<void> {
