@@ -1,0 +1,18 @@
+services:
+  glia:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: glia
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      SQLITE_DB_PATH: /app/data/glia.db
+    volumes:
+      - glia_data:/app/data
+      - copilot_auth:/root/.config/github-copilot
+
+volumes:
+  glia_data:
+  copilot_auth:
