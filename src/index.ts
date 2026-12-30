@@ -1,4 +1,4 @@
-export const GLIA_VERSION = '0.2.0';
+export const GLIA_VERSION = '0.3.0';
 
 export function getAppInfo(): { name: string; version: string } {
   return {
@@ -8,6 +8,7 @@ export function getAppInfo(): { name: string; version: string } {
 }
 
 export * from './types/phase1.js';
+export * from './types/phase2.js';
 export * from './config/env.js';
 export * from './db/sqlite.js';
 export * from './db/memoryRepository.js';
@@ -15,3 +16,9 @@ export * from './db/taskRepository.js';
 export * from './db/watcherRepository.js';
 export * from './core/interactionBus.js';
 export * from './core/taskQueue.js';
+export * from './core/messageFormatter.js';
+export * from './account/guildGuard.js';
+export * from './account/plainTextGuard.js';
+export * from './account/pacingMiddleware.js';
+export * from './account/ownerDmSender.js';
+export * from './account/selfbotClient.js';
