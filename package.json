@@ -1,6 +1,6 @@
 {
   "name": "glia",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Personal stealth-first Discord autonomous assistant with dual-identity architecture, MCP server, and GitHub Copilot CLI",
   "type": "module",
   "main": "dist/index.js",
