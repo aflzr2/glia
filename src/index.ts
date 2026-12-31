@@ -46,7 +46,7 @@ import {
   type WatcherEventSource,
 } from './types/phase4.js';
 
-export const GLIA_VERSION = '0.5.0';
+export const GLIA_VERSION = '1.0.0';
 
 export function getAppInfo(): { name: string; version: string } {
   return {
